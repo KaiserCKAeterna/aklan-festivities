@@ -1,0 +1,32 @@
+.bg-orang
+{
+    background-color:#382747;
+}
+body 
+{
+    background-image: radial-gradient(circle, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.8) 100%), url('../assets/ati-atihan-background.png');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #414141;
+}
+.bg-dark-container
+{
+    background-color: rgba(0, 0, 0, 0.75);
+}
+.bg-orang-container-modal
+{
+    background-color: rgba(41, 34, 48, 0.75);
+    backdrop-filter: blur(5px);
+}
+.nav-tabs
+{
+    --bs-nav-link-color: #ffc107;
+    --bs-nav-link-hover-color: #ffc107;
+    --bs-nav-tabs-link-hover-border-color: #ffc107;
+    --bs-nav-tabs-link-active-color: #000000;
+    --bs-nav-tabs-link-active-bg: #ffc107;
+    --bs-nav-tabs-link-active-border-color: #ffc107;
+    --bs-nav-tabs-border-color: #ffc107;
+}

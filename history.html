@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aklan Festivities</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="customcss/style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+    
+    <!-- NavBar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-orang border-bottom border-3 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-semibold" style="color:rgb(209, 121, 49);" href="index.html"><img src="assets/Logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">AKLAN FESTIVITIES</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto nav-underline">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="events.html">Events</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link text-white active" aria-current="page" href="history.html">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item dropstart">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- This one gives a slight opaque dark background -->
+    <div class="bg-dark-container container">
+        <!-- History Page (Just historical information and cultural significance about the festivals and stuffs) -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <img src="assets/a-museum.jpg" alt="Museum" class="img-fluid rounded-5 mb-4">
+                    </div>
+                    <div class="col-lg-6 d-flex flex-column justify-content-center align-items-center">
+                        <img src="assets/nino.jpg" alt="Museum" class="img-fluid rounded-5 mb-4">
+                    </div>
+                </div>
+                <h2 class="display-5 fw-semibold text-warning mb-4">Short History of Aklan Festivals</h2>
+                <p class="lead fw-normal text-white">The festivals of Aklan are a vibrant tapestry woven from centuries of history, culture, and devotion. The most renowned of these is the Ati-Atihan Festival, celebrated in honor of the Santo Niño (Holy Child). This festival traces its roots back to the 13th century when the indigenous Ati people welcomed Malay settlers to their land. The settlers brought with them the image of the Santo Niño, and in gratitude, they held a celebration that has evolved into the grand festivities we witness today.</p>
+                <p class="lead fw-normal text-white">Over the years, Aklan's festivals have grown to encompass a variety of cultural expressions, from street dancing and music to religious processions and community feasts. Each festival serves as a living testament to the province's rich heritage, reflecting the resilience, creativity, and communal spirit of its people. Through these celebrations, both locals and visitors alike can experience the heart and soul of Aklan, making every festival not just an event, but a journey through time.</p>
+                <p class="lead fw-normal text-white">From the 1950s through the 1970s, the celebration expanded into a larger public spectacle, with leadership in the 1970s helping shape its modern festival format and January declared Ati-Atihan Month in 1989.</p>
+            </div>
+        </section>
+
+        <!-- Modals here for the sources, just a redirect pop-up warning of sorts -->
+         <section class="py-5">
+            <div class="container d-flex justify-content-center align-items-center">
+                <button type="button" class="btn btn-lg btn-outline-warning" data-bs-toggle="modal" data-bs-target="#sourceModal">
+                    Sources
+                </button>
+                <div class="modal fade" id="sourceModal" tabindex="-1" aria-labelledby="sourceModalLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content bg-orang-container-modal text-white">
+                            <div class="modal-header">
+                                <h5 class="modal-title text-warning" id="sourceModalLabel">Sources</h5>
+                                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p class="lead fw-normal text-white">These links will redirect you to another website not affiliated with Aklan Festivities. Please browse safely.</p>
+                                <ul>
+                                    <li><a class="link-offset-2 link-offset-3-hover link-underline-warning link-underline-opacity-0 link-underline-opacity-75-hover text-warning" href="https://www.officialgazette.gov.ph/2019/01/14/ati-atihan-festival/" target="_blank">Official Gazette of the Republic of the Philippines</a></li>
+                                    <li><a class="link-offset-2 link-offset-3-hover link-underline-warning link-underline-opacity-0 link-underline-opacity-75-hover text-warning" href="https://www.philippinecountry.com/philippine_festivals/ati_atihan_festival.html" target="_blank">Philippine Country - Ati-Atihan Festival</a></li>
+                                    <li><a class="link-offset-2 link-offset-3-hover link-underline-warning link-underline-opacity-0 link-underline-opacity-75-hover text-warning" href="https://www.itsmorefuninthephilippines.com/ati-atihan-festival/" target="_blank">It's More Fun in the Philippines - Ati-Atihan Festival</a></li>
+                                </ul>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-outline-warning" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <p class="text-center">© 2026 Aklan Festivities. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

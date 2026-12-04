@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aklan Festivities</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="customcss/style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+    
+    <!-- NavBar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-orang border-bottom border-3 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-semibold" style="color:rgb(209, 121, 49);" href="index.html"><img src="assets/Logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">AKLAN FESTIVITIES</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto nav-underline">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="events.html">Events</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link text-white" href="history.html">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item dropstart">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- This one gives a slight opaque dark background -->
+    <div class="bg-dark-container container">
+    <!-- First Section (Introduction cuz why not) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-semibold text-warning">Welcome to Aklan Festivities</h1>
+                    <p class="lead fw-normal text-white">Welcome to Aklan’s vibrant festival guide. From the iconic, drum-beating energy of Kalibo’s Ati-Atihan to colorful town harvests and sacred traditions, discover the rich heritage and spirited celebrations that bring our province to life.</p>
+                    <div class="gap-3 d-flex flex justify-content-center align-items-center">
+                        <a href="events.html" class="btn btn-outline-warning btn-lg my-3">Explore Events</a>
+                        <a href="history.html" class="btn btn-outline-warning btn-lg my-3">Explore History</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-flex justify-content-center align-items-center">
+                    <img src="assets/hero-atihan.jpg" alt="Hero Image of Ati-Atihan" class="img-fluid rounded-5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel (Some pictures of the events or something to show off for the users/visitors) -->
+    <section class="py-5">
+        <div class="container">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="assets/fest.jpg" class="d-block w-100 rounded-5" alt="Event 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/fest2.jpg" class="d-block w-100 rounded-5" alt="Event 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/fest3.jpg" class="d-block w-100 rounded-5" alt="Event 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Jumbotron (going to Events and Gallery links) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-semibold text-warning">Explore Our Events</h2>
+                    <p class="lead text-white fw-normal">Discover the exciting festivals and celebrations happening in Aklan.</p>
+                    <a href="events.html" class="btn btn-outline-warning btn-lg d-flex flex justify-content-center">View Events</a>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-semibold text-warning">Check Our Gallery</h2>
+                    <p class="lead text-white fw-normal">Browse through our collection of festival photos and memories.</p>
+                    <a href="gallery.html" class="btn btn-outline-warning btn-lg d-flex flex justify-content-center">View Gallery</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <p class="text-center">© 2026 Aklan Festivities. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

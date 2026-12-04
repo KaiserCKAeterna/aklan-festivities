@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aklan Festivities</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="customcss/style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+    
+    <!-- NavBar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-orang border-bottom border-3 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-semibold" style="color:rgb(209, 121, 49);" href="index.html"><img src="assets/Logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">AKLAN FESTIVITIES</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto nav-underline">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="events.html">Events</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link text-white" href="history.html">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item dropstart">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- This one gives a slight opaque dark background -->
+    <div class="bg-dark-container container">
+        <!-- Contact Page (Forms, just a very simple one lol) -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4" style="padding-top: 140px; padding-bottom: 140px;">
+                    <div class="col-lg-6">
+                        <h2 class="display-5 fw-semibold text-warning">Contact Us</h2>
+                        <p class="lead text-white fw-normal">Have questions or feedback? Reach out to us!</p>
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label text-white">Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label text-white">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label text-white">Message</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Enter your message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-warning">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="col-lg-6 d-flex flex-column justify-content-center">
+                        <h2 class="display-5 fw-semibold text-warning">Our Location</h2>
+                        <p class="lead text-white fw-normal">You can find us at the following location:</p>
+                        <address class="text-white">
+                            <strong>Aklan Festivities</strong><br>
+                            Roxas Avenue<br>
+                            Kalibo, Aklan<br>
+                            Philippines
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <p class="text-center">© 2026 Aklan Festivities. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

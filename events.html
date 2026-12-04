@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aklan Festivities</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="customcss/style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+    
+    <!-- NavBar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-orang border-bottom border-3 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-semibold" style="color:rgb(209, 121, 49);" href="index.html"><img src="assets/Logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">AKLAN FESTIVITIES</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto nav-underline">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white active" aria-current="page" href="events.html">Events</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link text-white" href="history.html">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item dropstart">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- This one gives a slight opaque dark background -->
+    <div class="bg-dark-container container">
+        <!-- First Section (This will be the monthly calendar using Nav link Tabs and iframes, this will be a bit complicated and hard part, might gonna use AI for the iframe html files to speed things up) -->
+        <!-- Do note: Infos are made up -->
+        <section class="py-5">
+            <div class="container">
+                <h2 class="display-5 fw-semibold text-warning">Aklan Events Calendar</h2>
+                <p class="lead text-white fw-normal">Stay updated with the latest events and festivities happening in Aklan. Explore our interactive calendar to plan your visit and immerse yourself in the vibrant culture of our province.</p>
+                <ul class="nav nav-tabs" id="eventsTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="january-tab" data-bs-toggle="tab" data-bs-target="#january" type="button" role="tab" aria-controls="january" aria-selected="true">January</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="february-tab" data-bs-toggle="tab" data-bs-target="#february" type="button" role="tab" aria-controls="february" aria-selected="false">February</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="march-tab" data-bs-toggle="tab" data-bs-target="#march" type="button" role="tab" aria-controls="march" aria-selected="false">March</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="april-tab" data-bs-toggle="tab" data-bs-target="#april" type="button" role="tab" aria-controls="april" aria-selected="false">April</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="may-tab" data-bs-toggle="tab" data-bs-target="#may" type="button" role="tab" aria-controls="may" aria-selected="false">May</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="june-tab" data-bs-toggle="tab" data-bs-target="#june" type="button" role="tab" aria-controls="june" aria-selected="false">June</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="july-tab" data-bs-toggle="tab" data-bs-target="#july" type="button" role="tab" aria-controls="july" aria-selected="false">July</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="august-tab" data-bs-toggle="tab" data-bs-target="#august" type="button" role="tab" aria-controls="august" aria-selected="false">August</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="september-tab" data-bs-toggle="tab" data-bs-target="#september" type="button" role="tab" aria-controls="september" aria-selected="false">September</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="october-tab" data-bs-toggle="tab" data-bs-target="#october" type="button" role="tab" aria-controls="october" aria-selected="false">October</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="november-tab" data-bs-toggle="tab" data-bs-target="#november" type="button" role="tab" aria-controls="november" aria-selected="false">November</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="december-tab" data-bs-toggle="tab" data-bs-target="#december" type="button" role="tab" aria-controls="december" aria-selected="false">December</button>
+                    </li>
+                </ul>
+                <div class="tab-content mt-3" id="eventsTabContent">
+                    <div class="tab-pane fade show active" id="january" role="tabpanel" aria-labelledby="january-tab">
+                        <iframe src="calendar-iframes/january.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="february" role="tabpanel" aria-labelledby="february-tab">
+                        <iframe src="calendar-iframes/february.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="march" role="tabpanel" aria-labelledby="march-tab">
+                        <iframe src="calendar-iframes/march.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="april" role="tabpanel" aria-labelledby="april-tab">
+                        <iframe src="calendar-iframes/april.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="may" role="tabpanel" aria-labelledby="may-tab">
+                        <iframe src="calendar-iframes/may.html" style="border: 0; width: 100%; height: 470px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="june" role="tabpanel" aria-labelledby="june-tab">
+                        <iframe src="calendar-iframes/june.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="july" role="tabpanel" aria-labelledby="july-tab">
+                        <iframe src="calendar-iframes/july.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="august" role="tabpanel" aria-labelledby="august-tab">
+                        <iframe src="calendar-iframes/august.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="september" role="tabpanel" aria-labelledby="september-tab">
+                        <iframe src="calendar-iframes/september.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="october" role="tabpanel" aria-labelledby="october-tab">
+                        <iframe src="calendar-iframes/october.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="november" role="tabpanel" aria-labelledby="november-tab">
+                        <iframe src="calendar-iframes/november.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="tab-pane fade" id="december" role="tabpanel" aria-labelledby="december-tab">
+                        <iframe src="calendar-iframes/december.html" style="border: 0; width: 100%; height: 450px;" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Second Section (List of Events using Cards listing events information in the format of columns and rows, includes search and filter)-->
+        <section class="pt-0 pb-5">
+            <div class="container">
+                <h2 class="display-5 fw-semibold text-warning">List of Events</h2>
+                <p class="lead text-white fw-normal">Discover the vibrant celebrations and cultural festivities that make Aklan a unique destination. Explore our curated list of upcoming events and plan your visit to experience the rich heritage of our province.</p>
+                <div class="container py-4">
+                    <div class="row g-2 align-items-center mb-3">
+                        <div class="col-12 col-md-5">
+                            <input id="searchInput" type="search" class="form-control" placeholder="Search event name..." aria-label="Search events">
+                        </div>
+                        <div class="col-12 col-md-7">
+                            <div id="categoryFilter" class="btn-group flex-wrap" role="group" aria-label="Filter by category">
+                                <button type="button" class="btn btn-outline-warning active" data-category="all">All</button>
+                                <button type="button" class="btn btn-outline-warning" data-category="festival">Festival</button>
+                                <button type="button" class="btn btn-outline-warning" data-category="feast">Feast</button>
+                                <button type="button" class="btn btn-outline-warning" data-category="holiday">Holiday</button>
+                                <button type="button" class="btn btn-outline-warning" data-category="parade">Parade</button>
+                            </div>
+                        </div>
+                    </div>
+                    <p id="resultCount" class="text-secondary small mb-3"></p>
+                    <div id="eventList" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                        <div class="col event-item" data-name="Lezo Ati-Atihan Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Lezo Ati-Atihan Festival</h5>
+                                    <p class="card-text text-secondary">January 4 • Lezo, Panay, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Kalibo Ati-Atihan Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Kalibo Ati-Atihan Festival</h5>
+                                    <p class="card-text text-secondary">January 18 • Kalibo, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Madyaas Art Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Madyaas Art Festival</h5>
+                                    <p class="card-text text-secondary">February 16 • Kalibo, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Saguibin Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Saguibin Festival</h5>
+                                    <p class="card-text text-secondary">March 11 • Banga, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="XIX Martyrs of Aklan" data-category="holiday">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Holiday</span>
+                                    <h5 class="card-title">XIX Martyrs of Aklan</h5>
+                                    <p class="card-text text-secondary">March 23 • Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Aklan Day Celebration" data-category="holiday">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Holiday</span>
+                                    <h5 class="card-title">Aklan Day Celebration</h5>
+                                    <p class="card-text text-secondary">April 25 • Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Lechon Parade" data-category="parade">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Parade</span>
+                                    <h5 class="card-title">Lechon Parade</h5>
+                                    <p class="card-text text-secondary">April 28 • Numancia, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Fiesta de Obreros" data-category="feast">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Feast</span>
+                                    <h5 class="card-title">Fiesta de Obreros</h5>
+                                    <p class="card-text text-secondary">May 1 • Malay, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Bugna Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Bugna Festival</h5>
+                                    <p class="card-text text-secondary">June 15 • Tangalan, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Malay Day" data-category="holiday">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Holiday</span>
+                                    <h5 class="card-title">Malay Day</h5>
+                                    <p class="card-text text-secondary">June 15 • Malay, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Feast of St. John the Baptist" data-category="feast">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Feast</span>
+                                    <h5 class="card-title">Feast of St. John the Baptist</h5>
+                                    <p class="card-text text-secondary">June 24 • Kalibo, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Tinuom Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Tinuom Festival</h5>
+                                    <p class="card-text text-secondary">July 29 • Madalag, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Heroes of Vivo Tangalan" data-category="holiday">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Holiday</span>
+                                    <h5 class="card-title">Heroes of Vivo Tangalan</h5>
+                                    <p class="card-text text-secondary">July 31 • Vivo, Tangalan, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Enchanting Balete" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Enchanting Balete</h5>
+                                    <p class="card-text text-secondary">October 23 • Balete, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Kalibo Day" data-category="holiday">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Holiday</span>
+                                    <h5 class="card-title">Kalibo Day</h5>
+                                    <p class="card-text text-secondary">November 3 • Kalibo, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Baesa Parada" data-category="parade">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Parade</span>
+                                    <h5 class="card-title">Baesa Parada</h5>
+                                    <p class="card-text text-secondary">November 24 • Libacao, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Pyesta it Parol sa Batan" data-category="feast">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Feast</span>
+                                    <h5 class="card-title">Pyesta it Parol sa Batan</h5>
+                                    <p class="card-text text-secondary">December 1 • Batan, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col event-item" data-name="Kali-Ugyon Festival" data-category="festival">
+                            <div class="card event-card h-100 text-light bg-black border border-warning bg-opacity-25">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning mb-2 bg-opacity-100">Festival</span>
+                                    <h5 class="card-title">Kali-Ugyon Festival</h5>
+                                    <p class="card-text text-secondary">December 30 • Libacao, Aklan</p>
+                                </div>
+                            </div>
+                        </div>
+                    <p id="emptyMsg" class="text-warning text-center my-5 d-none">No events match your search.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Third Section (Countdown Timer) -->
+        <section class="py-5">
+            <div class="container text-center">
+                <h2 class="display-5 fw-semibold text-warning">Countdown to the Next Big Event</h2>
+                <p class="lead text-white fw-normal">Join us in celebrating another wonderful occasion! Mark your calendars and get ready for an unforgettable experience filled with music, dance, and cultural heritage.</p>
+                <div id="countdown" class="d-flex justify-content-center gap-4 mt-4">
+                    <div>
+                        <span id="days" class="fs-1 fw-bold text-warning">00</span>
+                        <div class="text-white">Days</div>
+                    </div>
+                    <div>
+                        <span id="hours" class="fs-1 fw-bold text-warning">00</span>
+                        <div class="text-white">Hours</div>
+                    </div>
+                    <div>
+                        <span id="minutes" class="fs-1 fw-bold text-warning">00</span>
+                        <div class="text-white">Minutes</div>
+                    </div>
+                    <div>
+                        <span id="seconds" class="fs-1 fw-bold text-warning">00</span>
+                        <div class="text-white">Seconds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <p class="text-center">© 2026 Aklan Festivities. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="timer.js"></script>
+    <script src="search-filter.js"></script>
+</body>
+</html>
